@@ -1,0 +1,16 @@
+escalation_id,ticket_id,escalated_at,escalated_by,escalated_to,escalation_level,reason,priority,status,resolved_at,notes
+ESC-501,TKT-1028,2026-11-21 05:00,Divya R,Lakshmi V,Management,Customer requested manager,Low,Resolved,2026-11-23 03:00,Awaiting customer response
+ESC-502,TKT-1018,2026-11-08 16:00,Priya Nair,Rahul M,L2,Customer requested manager,Medium,In Review,,Awaiting customer response
+ESC-503,TKT-1003,2026-11-11 19:00,Karthik S,Rahul M,L2,Repeated complaint,Medium,Resolved,2026-11-11 23:00,Engineering involved
+ESC-504,TKT-1001,2026-11-07 01:00,Priya Nair,Anitha K,L3,Refund above agent limit,Low,Open,,
+ESC-505,TKT-1022,2026-11-29 07:00,Priya Nair,Lakshmi V,L2,Technical issue beyond L1,Medium,Resolved,2026-11-30 00:00,Customer follow-up pending
+ESC-506,TKT-1009,2026-11-17 10:00,Suresh B,Rahul M,Management,Security concern,Medium,Resolved,2026-11-18 09:00,
+ESC-507,TKT-1017,2026-11-13 16:00,Divya R,Lakshmi V,Management,Customer requested manager,Critical,Open,,Root cause identified
+ESC-508,TKT-1011,2026-11-16 00:00,Karthik S,Rahul M,L2,Unresolved after 2 attempts,Medium,Open,,Root cause identified
+ESC-509,TKT-1029,2026-12-11 09:00,Arun Kumar,Lakshmi V,L2,Customer requested manager,High,In Review,,
+ESC-510,TKT-1039,2026-11-06 14:00,Arun Kumar,Rahul M,L2,Security concern,Critical,In Review,,Awaiting customer response
+ESC-511,TKT-1023,2026-11-26 23:00,Priya Nair,Anitha K,Management,SLA breach risk,Medium,Resolved,2026-11-28 02:00,Customer follow-up pending
+ESC-512,TKT-1014,2026-12-03 18:00,Priya Nair,Lakshmi V,Management,SLA breach risk,Low,Resolved,2026-12-04 12:00,Customer follow-up pending
+ESC-513,TKT-1031,2026-11-19 14:00,Meera Iyer,Rahul M,Management,Security concern,High,In Review,,Awaiting customer response
+ESC-514,TKT-1037,2026-11-24 21:00,Meera Iyer,Lakshmi V,L3,Refund above agent limit,Low,Resolved,2026-11-26 07:00,Engineering involved
+ESC-515,TKT-1004,2026-11-13 14:00,Meera Iyer,Rahul M,L2,Refund above agent limit,High,Open,,Refund approved
